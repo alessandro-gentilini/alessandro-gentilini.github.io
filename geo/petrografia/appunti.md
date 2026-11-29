@@ -492,6 +492,8 @@ La calcite è stabile a temperatura ambiente mentre l'aragonite è stabile a tem
 Aragonite e calcite sono in sistemi cristallini diversi: esagonale la calcite, ortorombico l'aragonite.  
 $CaCO_3$
 
+**Calcsilicato** Roccia metamorfica fatta di silicati di calcio e alluminio e che deriva dal metamorfismo di calcari impuri (impuro significa per esempio che contiene non solo calcite ma anche una frazione silicoclastica).
+
 **Carbonati**, minerali in cui il gruppo anionico è $(CO_3)^{–2}$.  
 ESempi sono la calcite, la magnesite, la dolomite.
 
@@ -530,6 +532,8 @@ spessartina, solo manganese
 
 **K-feldspati**, minerali. Sinonimo di alcali-feldspati.
 
+**Marna** Calcare che contiene una quantità significativa di fango silicoclastico.
+
 **Miche**, minerali. Muscovite, biotite.  
 !!!FARE MEGLIO!!!
 
@@ -543,7 +547,6 @@ Il greco ὄμφαξ (omphax) significa uva acerba, con allusione al tipico colo
 
 **Periclasio**, minerale, è un alogenuro.  
 È ossido di magnesio, $MgO$. È nel sistema cristallino cubico.
-
 
 **Peridotite** Roccia composta soprattutto da olivina e pirosseni. Tipica del mantello.
 
@@ -568,6 +571,8 @@ Roccia fatta principalmente dai minerali serpentino e magnetite. La serpentinite
 
 **Silicato anidro di alluminio**, minerale. È un nesosilicato con formula $Al_2 Si O_5$ che ha i tre polimorfi sillimanite, andalusite e cianite.  
 AVB lo ha anche chiamato Allumosilicato.
+
+**Skarn** Roccia metamorfica di contatto che contiene calcsilicati e minerali di ferro che possono essere in abbondanza tale da essere oggetto di coltivazione mineraria.
 
 **Pertite** smescolamento parallelo o subparallelo di feldspato ricco di potassio (di solito microclino) e di feldspato ricco di sodio (di solito albite). Lo smescolamento è dovuto ad essoluzione. Le regioni con gli smescolamenti sono visibili ad occhio nudo.
 
