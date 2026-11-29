@@ -475,6 +475,8 @@ Il termine puro composto da sodio è l'albite.
 **Anfiboli**, minerali. Gruppo importante di silicati costituenti le rocce, caratterizzati da una catena doppia di tetraedri estesa infinitamente. Sono minerali idrati con Ca, Mg, Fe, Na, Al e Si come costituenti principali.  
 !!!ESEMPI!!!
 
+**Aragonite**, minerale. È un carbonato di calcio, polimorfo della calcite.  
+
 **Augite**, minerale. È il pirosseno più comune.
 
 **Basalto** Roccia ignea vulcanica/effusiva a grana fine fatta da proporzioni uguali di plagioclasio e pirosseno (od olivina). È la roccia ignea più comune e forma i fondali oceanici.  
@@ -482,11 +484,21 @@ Il suo equivalente plutonico è il gabbro.
 
 **Biotite**, minerale. È un fillosilicato. Aka mica scura.
 
+**Calcite**, minerale. È un carbonato di calcio.  
+Sono state descritte più di 300 forme; il suo polimorfo è l'aragonite.  
+La calcite è stabile a temperatura ambiente mentre l'aragonite è stabile a temperature e pressioni più alte.
+$CaCO_3$
+
 **Carbonati**, minerali in cui il gruppo anionico è $(CO_3)^{–2}$.  
 ESempi sono la calcite, la magnesite, la dolomite.
 
 **Clinopirosseno**, minerali. Sottogruppo dei pirosseni con simmetria monoclina.  
 Diopside ha magnesio, hedembergite ha ferro.
+
+**Dolomia**, roccia composta dal minerale dolomite.
+
+**Dolomite**, minerale. È un carbonato di calcio e magnesio.  
+$CaMg(CO_3)_2$
 
 **Eclogite (facies)** Associazione di minerali metamorfici formata a pressioni superiori di 1 GPa e caratterizzata dalla presenza di pirosseno giadeitico e granato ricco di piropo.
 
