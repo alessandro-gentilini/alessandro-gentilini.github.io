@@ -476,6 +476,8 @@ Il termine puro composto da sodio è l'albite.
 !!!ESEMPI!!!
 
 **Aragonite**, minerale. È un carbonato di calcio, polimorfo della calcite.  
+Aragonite e calcite sono in sistemi cristallini diversi: esagonale la calcite, ortorombico l'aragonite.  
+$CaCO_3$
 
 **Augite**, minerale. È il pirosseno più comune.
 
@@ -486,7 +488,8 @@ Il suo equivalente plutonico è il gabbro.
 
 **Calcite**, minerale. È un carbonato di calcio.  
 Sono state descritte più di 300 forme; il suo polimorfo è l'aragonite.  
-La calcite è stabile a temperatura ambiente mentre l'aragonite è stabile a temperature e pressioni più alte.
+La calcite è stabile a temperatura ambiente mentre l'aragonite è stabile a temperature e pressioni più alte.  
+Aragonite e calcite sono in sistemi cristallini diversi: esagonale la calcite, ortorombico l'aragonite.  
 $CaCO_3$
 
 **Carbonati**, minerali in cui il gruppo anionico è $(CO_3)^{–2}$.  
@@ -537,6 +540,10 @@ Il nome deriva da Muscovy che significa "vetro di Mosca".
 Il greco ὄμφαξ (omphax) significa uva acerba, con allusione al tipico colore verde dell'onfacite.
 
 **Ortopirosseno**, minerali. Sottogruppo dei pirosseni con simmetria ortorombica.
+
+**Periclasio**, minerale, è un alogenuro.  
+È ossido di magnesio, $MgO$. È nel sistema cristallino cubico.
+
 
 **Peridotite** Roccia composta soprattutto da olivina e pirosseni. Tipica del mantello.
 
