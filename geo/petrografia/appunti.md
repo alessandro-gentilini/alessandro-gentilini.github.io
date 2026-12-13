@@ -553,6 +553,8 @@ Il greco ὄμφαξ (omphax) significa uva acerba, con allusione al tipico colo
 La composizione è tipicamente granitica.  
 Le pegmatiti si formano durante il consolidamento del magma, nella omonima fase. I fluidi acquosi dapprima sono supercritici (non si distingue cioè la fase liquida da quella gassosa) e danno reazioni di metasomatismo in cui acidi di fluoro e cloro attaccano sia il plutone granitico che la roccia incassante (genesi della roccia metamorfica detta Greisen); la pressione del fluido supercritico può fratturare la roccia e quindi aumentano le vie percorse dal fluido e si promuovono ulteriori reazioni metasomatiche.  
 Al diminuire della temperatura i fluidi non sono più critici, c'è la coesistenza di fase gassosa e liquida e l'abbondanza di acqua conduce alla cristallizzazione di pochi grandi cristalli, invece di molti e piccoli, che costituiscono la grana grossa della pegmatite.  
+Il melt pegmatitico ricco in acqua è relativamente poco viscoso e quindi può penetrare e riempire le fratture e le cavità sia nel plutone granitico che nella roccia incassante.  
+Le pegmatiti possono essere fonte di elementi essenziali nel mondo tecnologico odierno.  
 Dal greco πηγμα (pegma) che significa "congiunto, collegato" come gli elementi di un telaio=framework, ipotizzo per descrivere l'olocristallinità, cioè tutti i cristalli si toccano.
 
 **Periclasio**, minerale, è un alogenuro.  
@@ -585,6 +587,8 @@ AVB lo ha anche chiamato Allumosilicato.
 **Skarn** Roccia metamorfica di contatto che contiene calcsilicati e minerali di ferro che possono essere in abbondanza tale da essere oggetto di coltivazione mineraria.
 
 **Pertite** smescolamento parallelo o subparallelo di feldspato ricco di potassio (di solito microclino) e di feldspato ricco di sodio (di solito albite). Lo smescolamento è dovuto ad essoluzione. Le regioni con gli smescolamenti sono visibili ad occhio nudo.
+
+**Roccia incassante** È la roccia in cui viene iniettato il magma, in inglese è detta _host rock_. [MMD]
 
 **Solvus** Linea in un diagramma di fase che indica la temperatura e la composizione al di sotto delle quali una soluzione solida diventa instabile e si divide in due fasi separate.
 
