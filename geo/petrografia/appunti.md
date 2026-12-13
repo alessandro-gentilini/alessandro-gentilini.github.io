@@ -466,7 +466,9 @@ Senza il campione il campo deve essere uniforme nero (minima luminosità). Se co
 
 **torbido**=_cloudy_?
 
-# Glossario da [K&P] e da Indice dei minerali in [K]
+# Glossario
+
+Principalmente da [K&P] e da "Indice dei minerali" in [K], etimologie da [IUGS], anche [CARG].
 
 **Alcali-feldspati**, minerali. Feldspati composti da potassio K e sodio Na.  
 Il termine puro composto da potassio ha i tre polimorfi ortoclasio, microclino e sanidino.  
@@ -528,6 +530,8 @@ spessartina, solo manganese
 
 **Granito** Roccia ignea a grana da media a grossa e composta all’incirca da un terzo di quarzo e due terzi di feldspati alcalini.
 
+**Greisen** roccia metamorfica/metasomatica in cui il protolite è un plutone e/o la roccia incassante che è trasformata in greisen da reazioni con fluidi caldi e acidi. Vedi pegmatite.
+
 **Hornfels** Roccia metamorfica di contatto senza foliazione.
 
 **K-feldspati**, minerali. Sinonimo di alcali-feldspati.
@@ -544,6 +548,12 @@ Il nome deriva da Muscovy che significa "vetro di Mosca".
 Il greco ὄμφαξ (omphax) significa uva acerba, con allusione al tipico colore verde dell'onfacite.
 
 **Ortopirosseno**, minerali. Sottogruppo dei pirosseni con simmetria ortorombica.
+
+**Pegmatite**, roccia. È una roccia ignea a tessitura olocristallina con cristalli faneritici di dimensioni oltre al centimetro.  
+La composizione è tipicamente granitica.  
+Le pegmatiti si formano durante il consolidamento del magma, nella omonima fase. I fluidi acquosi dapprima sono supercritici (non si distingue cioè la fase liquida da quella gassosa) e danno reazioni di metasomatismo in cui acidi di fluoro e cloro attaccano sia il plutone granitico che la roccia incassante (genesi della roccia metamorfica detta Greisen); la pressione del fluido supercritico può fratturare la roccia e quindi aumentano le vie percorse dal fluido e si promuovono ulteriori reazioni metasomatiche.  
+Al diminuire della temperatura i fluidi non sono più critici, c'è la coesistenza di fase gassosa e liquida e l'abbondanza di acqua conduce alla cristallizzazione di pochi grandi cristalli, invece di molti e piccoli, che costituiscono la grana grossa della pegmatite.  
+Dal greco πηγμα (pegma) che significa "congiunto, collegato" come gli elementi di un telaio=framework, ipotizzo per descrivere l'olocristallinità, cioè tutti i cristalli si toccano.
 
 **Periclasio**, minerale, è un alogenuro.  
 È ossido di magnesio, $MgO$. È nel sistema cristallino cubico.
@@ -587,11 +597,19 @@ In assenza di magma la temperatura aumenta con la profondità, perché? Da cosa 
 Come cambia il gradiente con il da magmatismo?
 
 # Bibliografia
+[CARG] Glossario 3.0 per la Carta Geologica d'Italia alla scala 1:50.000.  
+https://progetto-carg.isprambiente.it/documentazione/glossario/index.php
+
 [Hoffmann] Frank Hoffmann, Introduction to Crystallography, Cham, 2020, Springer.
 
 [K&P] Cornelis Klein & Anthony R. Philpotts, Mineralogia e petrografia, Bologna, 2018, Zanichelli.
 
 [K] Cornelis Klein, Mineralogia, Bologna, 2004, Zanichelli.
+
+[M&S] Maresch & Schertl, Rocks - Description, identification, nomenclature, genesis. Stuttgart, 2024, Schweizerbart science publisher.
+
+[IUGS] Le Maitre et alii, Igneous Rocks: A Classification and Glossary of Terms, Cambridge, 2002, Cambridge University Press.
+
 
 [Mason] Roger Mason, Petrology of the metamorphic rocks, Dordrecht, 1991, Springer Netherlands
 
