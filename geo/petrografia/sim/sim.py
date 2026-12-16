@@ -54,7 +54,7 @@ def right_limb_inverse(T):
 
 T_start = max(T_A, T_B)
 T_end = 0
-X_start = 0.7
+X_start = 0.05
 cooling_rate__deg_per_time_unit = 2
 
 T_limb = None
@@ -101,6 +101,32 @@ plt.plot(x, y2, 'b-')
 plt.plot(x, y3, 'g-')
 plt.plot(X_start, T_limb, 'ko')
 plt.plot(Xs, Ts, 'ko')
+
 plt.figure()
 plt.plot(times, Xs)
+
+
+from matplotlib.animation import FuncAnimation
+from matplotlib.patches import Rectangle
+
+fig, ax = plt.subplots()
+ax.set_xlim(0, 1)
+ax.set_ylim(0, 1)
+ax.set_aspect("equal")
+ax.set_xticks([])
+ax.set_yticks([])
+square = Rectangle((0.25, 0.25), 0.5, 0.5)
+ax.add_patch(square)
+time_label = ax.set_title("")
+
+def update(frame):
+    value = np.clip(Xs[frame], 0, 1)
+    square.set_facecolor((1 - value, 0, value))
+    time_label.set_text(f"Time: {times[frame]}")
+    return square, time_label
+
+animation = FuncAnimation(
+    fig, update, frames=len(times), interval=100, blit=False, repeat=True
+)
+
 plt.show()
