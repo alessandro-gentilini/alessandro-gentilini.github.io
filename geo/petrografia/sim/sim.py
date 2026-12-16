@@ -55,7 +55,7 @@ def right_limb_inverse(T):
 T_start = max(T_A, T_B)
 T_end = 0
 X_start = 0.7
-cooling_rate__deg_per_time_unit = 1
+cooling_rate__deg_per_time_unit = 2
 
 T_limb = None
 limb_inverse = None
@@ -96,9 +96,11 @@ x = np.linspace(0,1,10000)
 y1 = [left_limb(i) for i in x]
 y2 = [right_limb(i) for i in x]
 y3 = [T_E for i in x]
-plt.plot(x, y1)
-plt.plot(x, y2)
-plt.plot(x, y3)
-plt.plot(X_start, T_limb, 'ro')
-plt.plot(Xs, Ts, 'go')
+plt.plot(x, y1, 'r-')
+plt.plot(x, y2, 'b-')
+plt.plot(x, y3, 'g-')
+plt.plot(X_start, T_limb, 'ko')
+plt.plot(Xs, Ts, 'ko')
+plt.figure()
+plt.plot(times, Xs)
 plt.show()
