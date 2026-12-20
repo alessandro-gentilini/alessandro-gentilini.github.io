@@ -467,7 +467,7 @@ Senza il campione il campo deve essere uniforme nero (minima luminosità). Se co
 **torbido**=_cloudy_?
 
 # Magma peridotitico
-In Claudio D'Amico e poi spiegato da https://claude.ai/chat/5c91eab1-fee9-3afb-ae74-c1c1e4bbc01c
+In Claudio D'Amico, "Appunti di petrografia, dalle lezioni del Prof. C. D'Amico", Bologna, 1970, e poi spiegato da https://claude.ai/chat/5c91eab1-fee9-3afb-ae74-c1c1e4bbc01c
 
 spiega meglio questo:
 
