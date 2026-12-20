@@ -6,16 +6,11 @@ author: "Alessandro Gentilini"
 
 # Suggerimenti per esame di Stratigrafia e Sedimentologia con il professor Alessandro Amorosi (a.a. 2025/26)
 
-    L'esame prevede una prova pratica di riconoscimento di strutture
-    sedimentarie (immagine fotografica del libro di testo "Sedimentografia"), 
-    necessaria per il superamento dell'esame, seguita da un colloquio orale, 
-    durante il quale saranno accertate: (1) la capacità dello studente di 
-    disegnare correttamente un log stratigrafico, (2) la conoscenza delle 
-    informazioni di base della stratigrafia sequenziale. Sul voto finale, la 
-    prova pratica pesa per il 33,33% e l'orale per il 66,66%.
+Descrizione dell'esame, tratta da [37467 - STRATIGRAFIA E SEDIMENTOLOGIA
+Anno Accademico 2025/2026](https://www.unibo.it/it/studiare/insegnamenti-competenze-trasversali-moocs/insegnamenti/insegnamento/2025/350755):
 
-Tratto da [37467 - STRATIGRAFIA E SEDIMENTOLOGIA
-Anno Accademico 2025/2026](https://www.unibo.it/it/studiare/insegnamenti-competenze-trasversali-moocs/insegnamenti/insegnamento/2025/350755)
+
+> L'esame prevede una prova pratica di riconoscimento di strutture sedimentarie (immagine fotografica del libro di testo "Sedimentografia"), necessaria per il superamento dell'esame, seguita da un colloquio orale, durante il quale saranno accertate: (1) la capacità dello studente di disegnare correttamente un log stratigrafico, (2) la conoscenza delle informazioni di base della stratigrafia sequenziale. Sul voto finale, la prova pratica pesa per il 33,33% e l'orale per il 66,66%.
 
 Il libro citato è:
 
