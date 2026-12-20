@@ -466,6 +466,71 @@ Senza il campione il campo deve essere uniforme nero (minima luminosità). Se co
 
 **torbido**=_cloudy_?
 
+# Magma peridotitico
+In Claudio D'Amico e poi spiegato da https://claude.ai/chat/5c91eab1-fee9-3afb-ae74-c1c1e4bbc01c
+
+spiega meglio questo:
+
+> L'esistenza di un magma peridotitico è un problema molto dibattuto. Su base sperimentale è possibile dire che un fuso peridotitico, anche se saturato d'acqua, non può aversi sotto i 1000 °C.  
+D'altra parte, le trasformazioni sulle rocce incassanti al contatto con peridotiti denunciano sempre temperature decisamente inferiori a queste.  
+Ciò costringe a ipotizzare che le peridotiti siano intruse allo stato in gran parte solido, lubrificate da una piccola porzione di fuso basaltico, che fu di solito espulso man mano che il corpo peridotitico prendeva posizione; il movimento di intrusione è sempre legato a fatti tettonici, i quali possono prolungarsi oltre il momento intrusivo.  
+L'impasto di cristalli di olivina e pirosseni sarebbe derivato per cristallizzazione frazionata di un magma basaltico (ora spiliti?), con accumulo gravitativo e successiva intrusione sintettonica.  
+Questo quadro, pur lasciando qualche perplessità, sembra l'unico legittimamente sostenibile.
+
+---
+
+Ti spiego il passaggio in modo più chiaro, un pezzo alla volta.
+
+## Il problema di fondo
+
+Le **peridotiti** sono rocce ultrafemiche, fatte soprattutto di olivina e pirosseni. Ci si chiede se si siano formate e messe in posto come **magma completamente fuso** (come succede per un granito o un basalto) oppure no. Il testo dice che la risposta è tutt'altro che scontata.
+
+## Due argomenti contro un magma peridotitico
+
+1. **Argomento sperimentale.** In laboratorio si è visto che una peridotite fonde solo a temperature molto alte: non si ottiene un fuso peridotitico sotto i 1000 °C, nemmeno aggiungendo acqua (che di solito abbassa molto la temperatura di fusione).
+
+2. **Argomento di campagna.** Quando una peridotite viene a contatto con le rocce che la circondano (le rocce incassanti), queste mostrano effetti di metamorfismo da contatto che indicano temperature molto più basse di 1000 °C. Se la peridotite fosse arrivata come magma a più di 1000 °C, le rocce vicine sarebbero state "cotte" molto di più.
+
+I due argomenti sono in contraddizione: il fuso richiederebbe temperature altissime, ma le rocce vicine dicono che quelle temperature non ci sono state.
+
+## La soluzione proposta
+
+Le peridotiti sono state **intruse in gran parte allo stato solido**, come una massa di cristalli che si muove, non come un liquido.
+
+- **Lubrificazione:** una piccola frazione di **fuso basaltico** (che fonde a temperature più basse) avvolgeva i cristalli e facilitava lo scorrimento, un po' come l'acqua che rende scorrevole un impasto di sabbia.
+- **Espulsione del fuso:** questo liquido, in genere, veniva spremuto fuori man mano che il corpo peridotitico si metteva in posto. Per questo nella roccia finale ne resta poco o nulla.
+- **Ruolo della tettonica:** a spingere la massa verso l'alto sono movimenti tettonici, che possono continuare anche dopo l'intrusione.
+
+## Origine dell'"impasto" di cristalli
+
+Il materiale solido avrebbe questa storia:
+
+1. Un **magma basaltico** raffredda lentamente.
+2. Per **cristallizzazione frazionata** si formano per primi i cristalli di olivina e pirosseni.
+3. Questi, più densi del liquido, **si accumulano sul fondo** per gravità (accumulo gravitativo).
+4. Il deposito di cristalli viene poi **intruso durante fasi tettoniche** (intrusione sintettonica).
+
+Il magma basaltico originario sarebbe oggi rappresentato dalle **spiliti** (basalti alterati, tipici delle serie ofiolitiche). Il punto interrogativo dell'autore indica che questo collegamento è un'ipotesi, non una certezza.
+
+## La conclusione
+
+L'autore ammette che il modello lascia qualche dubbio, ma lo ritiene l'unico che regge contemporaneamente ai dati sperimentali e a quelli di campagna.
+
+## In sintesi
+
+| Ipotesi | Problema |
+|---|---|
+| Peridotite intrusa come magma | Servono oltre 1000 °C, ma le rocce incassanti non mostrano temperature così alte |
+| **Peridotite intrusa come massa cristallina quasi solida** | Spiega le basse temperature di contatto; resta qualche perplessità |
+
+Se vuoi, posso approfondire un concetto specifico, come la cristallizzazione frazionata, le spiliti o il legame con le ofioliti.
+
+# Litosfera oceanica in Boschi, "Our concept of the Earth", 2024
+
+> You might be wondering what on earth I am talking about, so here’s an explanation, which I’ll try to keep as short as I can: think of a chunk of peridotite rising, by convection, towards the earth’s surface below a mid-ocean ridge. Above the asthenosphere the peridotite is fully solid631. As the peridotite rises, pressure goes down; the ambient temperature goes down too, but remember, rock in the mantle isn’t very good at conducting heat, so before it has time to cool by conduction, the peridotite starts to melt632, i.e., some combination of the minerals that form it—not all of them—melt. At that point, you can think of our peridotite parcel as “a sponge soaked up with liquid”633, except that the liquid comes from the sponge itself: it’s formed of whatever materials, within the peridotite, melt first. The proportion of liquid grows as the sponge rises towards the surface, and, as that happens, the chemical and mineral composition of both liquid and sponge gradually change. Eventually what happens is that, while the liquid is still buoyant, the sponge isn’t buoyant anymore. So, the materials that make up the peridotite separate up. The stuff that’s become liquid is released upwards, while the solid remains stuck—you might call it residual, because that’s the residue that’s left after extracting the fluid. People call this “differentiation”, or “segregation”. The stuff that’s risen up eventually gets to a point where, even at low pressure, it’s too cold to stay liquid, and so it solidifies again and becomes the basalt that makes up the oceanic crust. The dry sponge that’s left behind forms a layer which is the “depleted oceanic mantle lithosphere” that I was telling you about634. So, the oceanic lithosphere should be a three-layer thing, as in Fig. 8.41, with oceanic crust on top, depleted lithosphere in the middle, and normal lithosphere below635.
+
+(Boschi, 2024, p. 411)
+
 # Glossario
 
 Principalmente da [K&P] e da "Indice dei minerali" in [K], etimologie da [IUGS], anche [CARG].
