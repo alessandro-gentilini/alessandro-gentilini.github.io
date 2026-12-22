@@ -606,8 +606,9 @@ spessartina, solo manganese
 **Miche**, minerali. Muscovite, biotite.  
 !!!FARE MEGLIO!!!
 
-**Muscovite**, minerale. È un fillosilicato. Aka mica bianca.
-Il nome deriva da Muscovy che significa "vetro di Mosca".
+**Muscovite**, minerale. È un fillosilicato. Aka mica bianca.  
+Il nome deriva da Muscovy che significa "vetro di Mosca".  
+È idrata (Winter p.587).
 
 **Onfacite**, minerale. Pirosseno augitico ricco in sodio, si trova in eclogiti.  
 Il greco ὄμφαξ (omphax) significa uva acerba, con allusione al tipico colore verde dell'onfacite.
