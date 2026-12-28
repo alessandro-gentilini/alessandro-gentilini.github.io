@@ -546,7 +546,7 @@ Il termine puro composto da sodio è l'albite.
 Aragonite e calcite sono in sistemi cristallini diversi: esagonale la calcite, ortorombico l'aragonite.  
 $CaCO_3$
 
-**Augite**, minerale. È il pirosseno più comune.
+**Augite**, minerale. È il pirosseno più comune, verde scuro o nero.
 
 **Basalto** Roccia ignea vulcanica/effusiva a grana fine fatta da proporzioni uguali di plagioclasio e pirosseno (od olivina). È la roccia ignea più comune e forma i fondali oceanici.  
 Il suo equivalente plutonico è il gabbro.
@@ -569,6 +569,8 @@ Diopside ha magnesio, hedembergite ha ferro.
 
 **Diabase**, roccia. Dicco di composizione basaltica. Nel Regno Unito è noto come dolerite.  
 Roccia basaltica in cui la grana è marginalmente faneritica (Best 2003).
+
+**Diopside**, minerale. È un pirosseno verde chiaro o bianco.
 
 **Dolerite**, sinonimo di diabase.
 
@@ -634,7 +636,7 @@ Dal greco πηγμα (pegma) che significa "congiunto, collegato" come gli eleme
 **Peridotite** Roccia composta soprattutto da olivina e pirosseni. Tipica del mantello.
 
 **Pirosseni**, minerali. Gruppo di silicati con struttura formata da catene di tetraedri estese infinitamente e ricchi di Mg, Fe, Ca, Al e Si.  
-Il pirosseno più comune è l'augite.  
+Alcuni pirosseni: augite (verde scuro o nero), diopside (bianco o verde chiaro).  
 I pirosseni possono essere femici (e.g. enstatite-ferrosilite) ma anche non femici (e.g. Giadeite).
 
 **Plagioclasio**, minerali. La serie dei feldspati di Na-Ca.  
