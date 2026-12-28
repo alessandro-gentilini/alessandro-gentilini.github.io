@@ -608,6 +608,8 @@ spessartina, solo manganese
 
 **K-feldspati**, minerali. Sinonimo di alcali-feldspati.
 
+**Lawsonite**, minerale. È un sorosilicato idrato (contiene molecole di acqua).
+
 **Marna** Calcare che contiene una quantità significativa di fango silicoclastico.
 
 **Miche**, minerali. Muscovite, biotite.  
