@@ -567,6 +567,11 @@ ESempi sono la calcite, la magnesite, la dolomite.
 **Clinopirosseno**, minerali. Sottogruppo dei pirosseni con simmetria monoclina.  
 Diopside ha magnesio, hedembergite ha ferro.
 
+**Diabase**, roccia. Dicco di composizione basaltica. Nel Regno Unito è noto come dolerite.  
+Roccia basaltica in cui la grana è marginalmente faneritica (Best 2003).
+
+**Dolerite**, sinonimo di diabase.
+
 **Dolomia**, roccia composta dal minerale dolomite.
 
 **Dolomite**, minerale. È un carbonato di calcio e magnesio.  
