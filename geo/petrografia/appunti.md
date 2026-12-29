@@ -531,6 +531,20 @@ Se vuoi, posso approfondire un concetto specifico, come la cristallizzazione fra
 
 (Boschi, 2024, p. 411)
 
+# Descrizione di sezioni sottili ridisegnate
+
+## Metamorfismo prògrado statico, basico
+
+![Metamorfismo prògrado statico, basico, figura](Best_2003-Fig_14.6-prograde_thermal.png)
+
+![Metamorfismo prògrado statico, basico, didascalia](Best_2003-Caption_14.6-prograde_thermal.png)
+
+## Metamorfismo di contatto in peliti
+
+![Metamorfismo di contatto in peliti, figura](Best_2003-Fig_14.25-contact_metamorphic_aureole.png)
+
+![Metamorfismo di contatto in peliti, didascalia](Best_2003-Caption_14.25-contact_metamorphic_aureole.png)
+
 # Glossario
 
 Principalmente da [K&P] e da "Indice dei minerali" in [K], etimologie da [IUGS], anche [CARG].
@@ -675,8 +689,8 @@ AVB lo ha anche chiamato Allumosilicato.
 
 Le traiettorie $p-T$, intese come curve in 2D, possono essere di qualunque tipo?
 
-In generale direi che $p$ aumenta con la profondità, la sua derivata con la profondità (gradiente) dipende (solo?) dalla densità delle rocce sovrastanti.
-In assenza di magma la temperatura aumenta con la profondità, perché? Da cosa dipende il gradiente?
+In generale direi che $p$ aumenta con la profondità, la sua derivata con la profondità (gradiente) dipende (solo?) dalla densità delle rocce sovrastanti.  
+In assenza di magma la temperatura aumenta con la profondità, perché? Da cosa dipende il gradiente?  
 Come cambia il gradiente con il da magmatismo?
 
 # Bibliografia
