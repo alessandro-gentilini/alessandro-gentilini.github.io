@@ -535,6 +535,8 @@ Se vuoi, posso approfondire un concetto specifico, come la cristallizzazione fra
 
 Principalmente da [K&P] e da "Indice dei minerali" in [K], etimologie da [IUGS], anche [CARG].
 
+**Acida**, composizione. AVB lezione 7 maggio 2026 al minuto 41:33 dichiara che acido si riferisce alla quantità di ossido di silicio aka sìlice.
+
 **Alcali-feldspati**, minerali. Feldspati composti da potassio K e sodio Na.  
 Il termine puro composto da potassio ha i tre polimorfi ortoclasio, microclino e sanidino.  
 Il termine puro composto da sodio è l'albite.
@@ -636,6 +638,8 @@ Dal greco πηγμα (pegma) che significa "congiunto, collegato" come gli eleme
 È ossido di magnesio, $MgO$. È nel sistema cristallino cubico.
 
 **Peridotite** Roccia composta soprattutto da olivina e pirosseni. Tipica del mantello.
+
+**Pertite**
 
 **Pirosseni**, minerali. Gruppo di silicati con struttura formata da catene di tetraedri estese infinitamente e ricchi di Mg, Fe, Ca, Al e Si.  
 Alcuni pirosseni: augite (verde scuro o nero), diopside (bianco o verde chiaro).  
