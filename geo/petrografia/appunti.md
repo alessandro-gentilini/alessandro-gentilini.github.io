@@ -569,7 +569,7 @@ muscovite + plagioclasio + clorite + ilmenite -> paragonite + quarzo + biotite +
 
 Le figure seguenti sono tratte da Best - 2003 - Igneous and metamorphic petrology, seconda edizione.
 
-## tettonite
+## Metamorfismo progrado in ambiente regionale e sistema clastico
 
 ![tettoniti, figura](Best_2003-Fig_14.17-tectonite_fabric.png)
 
