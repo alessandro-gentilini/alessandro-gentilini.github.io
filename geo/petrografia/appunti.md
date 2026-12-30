@@ -615,6 +615,8 @@ Roccia basaltica in cui la grana è marginalmente faneritica (Best 2003).
 **Dolomite**, minerale. È un carbonato di calcio e magnesio.  
 $CaMg(CO_3)_2$
 
+**Dunite**, roccia composta prevalentemente di olivina.
+
 **Eclogite (facies)** Associazione di minerali metamorfici formata a pressioni superiori di 1 GPa e caratterizzata dalla presenza di pirosseno giadeitico e granato ricco di piropo.
 
 **Eclogite** Roccia chimicamente equivalente al basalto ma contenente minerali più densi. I tipici minerali che compongono l'eclogite sono l'onfacite e il granato piropo.
@@ -624,8 +626,12 @@ Altra definizione: roccia metamorfica di alta pressione contenente pirosseno omf
 
 **Facies metamorfica** Comprende tutte le rocce che si sono formate in condizioni di pressione e temperatura così simili che una data composizione chimica produce la stessa associazione di minerali.
 
+**Fayalite**, minerale, end member Ferrifero delle olivine.
+
 **Feldspati**, minerali. Gruppo importante di tectosilicati con composizione ricca in K, Na, Ca, Al, Si.  
 Comprende gli alcali-feldspati e i plagioclasi.
+
+**Forsterite**, minerale, end member Magnesifero delle olivine.
 
 **Gabbro** Roccia ignea plutonica/intrusiva formata da pirosseno (e olivina) e plagioclasio in parti approssimativamente uguali. Il plagioclasio ha un contenuto medio di anortite maggiore di An50.  
 Il suo equivalente vulcanico è il basalto.
@@ -654,6 +660,8 @@ spessartina, solo manganese
 **Muscovite**, minerale. È un fillosilicato. Aka mica bianca.  
 Il nome deriva da Muscovy che significa "vetro di Mosca".  
 È idrata (Winter p.587).
+
+**Olivina**, gruppo di minerali, nesosilicati. Soluzione solida completa con i due end member Forsterite (Magnese) e Fayalite (Ferro).
 
 **Onfacite**, minerale. Pirosseno augitico ricco in sodio, si trova in eclogiti.  
 Il greco ὄμφαξ (omphax) significa uva acerba, con allusione al tipico colore verde dell'onfacite.
