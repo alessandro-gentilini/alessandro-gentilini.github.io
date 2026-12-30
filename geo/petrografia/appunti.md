@@ -545,6 +545,20 @@ Se vuoi, posso approfondire un concetto specifico, come la cristallizzazione fra
 
 ![Metamorfismo di contatto in peliti, didascalia](Best_2003-Caption_14.25-contact_metamorphic_aureole.png)
 
+# Depletion rim in sezioni sottili
+
+## Granato e zona impoverita di biotite 
+
+![](40645_2015_55_Fig8_HTML.png)
+
+Irregular and branching morphologies of garnet porphyroblasts and biotite depletion zones. a Photomicrograph. b–e Compositional maps of Fe obtained by electron probe micro-analysis (EPMA). Green and red colors represent garnet and biotite, respectively. Black broken line in (a) and white broken lines in (b)–(e) denote the area of the biotite depletion zone. Blue broken line in (b) shows area of Fig. 9a–d. Tratto da Miyazaki 2015 Progress in Earth and Planetary Science https://doi.org/10.1186/s40645-015-0055-4
+
+## Biotite 
+
+![](i1553-040X-5-3-215-f901.jpeg)
+
+(B) Photomicrograph showing biotite zone schist (sample 16a) where a biotite porphyroblast has replaced some vein chlorite that formed in the chlorite zone. The inset photomicrograph shows an example of such a vein in chlorite zone phyllite (sample 5a), which is a chlorite (gray)-, plagioclase-, and quartz (clear)-filled extension fracture. The arrow in the large photomicrograph points to a depletion halo in the matrix (lighter colored matrix), which is also present on the top of the biotite porphyroblast. The biotite is clear where it has replaced vein chlorite and has passive quartz inclusions outside the vein. Tratto da Camilleri 2009 Geosphere https://doi.org/10.1130/GES00184.1
+
 # Glossario
 
 Principalmente da [K&P] e da "Indice dei minerali" in [K], etimologie da [IUGS], anche [CARG].
