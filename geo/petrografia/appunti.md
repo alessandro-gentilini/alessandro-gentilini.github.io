@@ -533,6 +533,8 @@ Se vuoi, posso approfondire un concetto specifico, come la cristallizzazione fra
 
 # Descrizione di sezioni sottili ridisegnate
 
+Le figure seguenti sono tratte da Best - 2003 - Igneous and metamorphic petrology, seconda edizione.
+
 ## Metamorfismo prògrado statico, basico
 
 ![Metamorfismo prògrado statico, basico, figura](Best_2003-Fig_14.6-prograde_thermal.png)
@@ -547,13 +549,17 @@ Se vuoi, posso approfondire un concetto specifico, come la cristallizzazione fra
 
 # Depletion rim in sezioni sottili
 
-## Granato e zona impoverita di biotite 
+## Crescita del granato e zona impoverita di biotite 
 
 ![](40645_2015_55_Fig8_HTML.png)
 
 Irregular and branching morphologies of garnet porphyroblasts and biotite depletion zones. a Photomicrograph. b–e Compositional maps of Fe obtained by electron probe micro-analysis (EPMA). Green and red colors represent garnet and biotite, respectively. Black broken line in (a) and white broken lines in (b)–(e) denote the area of the biotite depletion zone. Blue broken line in (b) shows area of Fig. 9a–d. Tratto da Miyazaki 2015 Progress in Earth and Planetary Science https://doi.org/10.1186/s40645-015-0055-4
 
-## Biotite 
+## Crescita della biotite e zona impoverita di clorite
+
+Una possibile reazione che ha clorite nei reagenti e biotite nei prodotti è la seguente reazione di disidratazione (pagina 208 q.n. IV):
+
+muscovite + plagioclasio + clorite + ilmenite -> paragonite + quarzo + biotite + granato + acqua
 
 ![](i1553-040X-5-3-215-f901.jpeg)
 
