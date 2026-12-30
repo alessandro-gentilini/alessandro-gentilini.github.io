@@ -565,6 +565,16 @@ muscovite + plagioclasio + clorite + ilmenite -> paragonite + quarzo + biotite +
 
 (B) Photomicrograph showing biotite zone schist (sample 16a) where a biotite porphyroblast has replaced some vein chlorite that formed in the chlorite zone. The inset photomicrograph shows an example of such a vein in chlorite zone phyllite (sample 5a), which is a chlorite (gray)-, plagioclase-, and quartz (clear)-filled extension fracture. The arrow in the large photomicrograph points to a depletion halo in the matrix (lighter colored matrix), which is also present on the top of the biotite porphyroblast. The biotite is clear where it has replaced vein chlorite and has passive quartz inclusions outside the vein. Tratto da Camilleri 2009 Geosphere https://doi.org/10.1130/GES00184.1
 
+# Descrizione di sezioni sottili ridisegnate
+
+Le figure seguenti sono tratte da Best - 2003 - Igneous and metamorphic petrology, seconda edizione.
+
+## tettonite
+
+![tettoniti, figura](Best_2003-Fig_14.17-tectonite_fabric.png)
+
+![tettoniti, didascalia](Best_2003-Caption_14.17-tectonite_fabric.png)
+
 # Glossario
 
 Principalmente da [K&P] e da "Indice dei minerali" in [K], etimologie da [IUGS], anche [CARG].
