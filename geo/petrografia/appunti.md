@@ -52,6 +52,10 @@ Da T. F. il primo luglio 2026
 - geotermom
 - leucosoma
 
+# Metamorfismo
+
+Reazioni chimiche in sistema chiuso, allo stato solido quindi senza cambiamenti di fase, con energia fornita da calore (cosiddetto metamorfismo statico) e/o da processi meccanici (cosiddetto metamorfismo dinamico).
+
 # Ottica mineralogica
 
 * Rifrazione e legge di Snell.  
