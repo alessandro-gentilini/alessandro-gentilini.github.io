@@ -579,6 +579,24 @@ Le figure seguenti sono tratte da Best - 2003 - Igneous and metamorphic petrolog
 
 ![tettoniti, didascalia](Best_2003-Caption_14.17-tectonite_fabric.png)
 
+# Esempi di relazioni blastesi - deformazione
+
+Tratti da Spry 1969, Metamorphic Textures, Pergamon Press.
+
+## Pre-cinematico
+
+![](Spry_1969-Fig_58-pre_cinematico.png)
+
+## Sin-cinematico
+
+![](Spry_1969-Fig_59-sin_cinematico.png)
+
+![](Spry_1969-Fig_60-sin_cinematico_snow_ball_garnet.png)
+
+## Post-cinematico
+
+![](Spry_1969-Fig_61-post_cinematico.png)
+
 # Glossario
 
 Principalmente da [K&P] e da "Indice dei minerali" in [K], etimologie da [IUGS], anche [CARG].
